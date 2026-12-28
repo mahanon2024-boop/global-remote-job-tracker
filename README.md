@@ -1,15 +1,11 @@
-# 🌍 Global Tech & Bio Remote Jobs & Internships Portal
+# Global Remote Job Tracker Kit
 
-An automated, multi-source career aggregator that fetches **1,100+ verified remote jobs and internships** daily across Software Engineering, AI, Data Science, and Biomedical/Healthcare Technology.
+An all-in-one offline job application tracking dashboard, Excel template, and AI prompt bundle built for global remote job seekers.
 
-### ✨ Key Features
-* **Multi-Source Live Aggregation:** Automatically collects opportunities from Remotive, Arbeitnow, Himalayas, RemoteOK, and Jobicy.
-* **Daily Auto-Updates:** Powered by Python and GitHub Actions to refresh listings every 24 hours with zero manual effort.
-* **Smart Filtering & Search:** Instant search by skills (Python, AI, Biomedical, Clinical) and one-click category filters with live counters.
-* **User Tools:** Quick job preview modal, local bookmarking (Saved Jobs), one-click link sharing, Dark/Light theme, and CSV export.
+## Features
+- **Offline HTML Dashboard (`Job-Tracker-App.html`):** Track companies, roles, salaries, and statuses with auto-saving in your browser and 1-click CSV export.
+- **Excel / Google Sheets Template:** Ready-to-use spreadsheet for traditional tracking.
+- **Top Remote Job Boards & AI Prompts:** Curated list of global remote job websites plus prompts for cover letters and resumes.
 
-### 🛠️ Tech Stack
-`Python` • `HTML5` • `CSS3` • `JavaScript` • `GitHub Actions` • `GitHub Pages`
-
-### 👨‍💻 Developer
-Engineered & Automated by **Azizul Hakim**
+## Download the Complete Kit
+Get the full offline app, spreadsheet template, and AI prompt pack on **Gumroad**: https://mahanon.gumroad.com/l/remote-job-tracker
