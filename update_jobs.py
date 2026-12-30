@@ -303,7 +303,7 @@ def generate_html(jobs):
                 'params' : {{}}
               }};
             </script>
-            <script data-cfasync="false" src="https://bauval.org/69b832ef8d2f851f1423966b05d583b0/invoke.js"></script>
+            <script data-cfasync="false" src="https://bauval.org/22/69b832ef8d2f851f1423966b05d583b0"></script>
         </div>
 
         <div class="stats-grid">
@@ -588,4 +588,3 @@ if __name__ == "__main__":
     all_jobs = fetch_all_jobs()
     generate_html(all_jobs)
     print(f"Success! Generated index.html with {len(all_jobs)} total roles.")
-    
