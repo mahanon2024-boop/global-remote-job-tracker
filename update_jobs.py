@@ -291,6 +291,21 @@ def generate_html(jobs):
             </div>
         </div>
 
+        <!-- Adsterra Top Banner -->
+        <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:10px;margin-bottom:20px;text-align:center;overflow-x:auto">
+            <div style="font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:4px">Sponsored</div>
+            <script>
+              atOptions = {{
+                'key' : '69b832ef8d2f851f1423966b05d583b0',
+                'format' : 'iframe',
+                'height' : 90,
+                'width' : 728,
+                'params' : {{}}
+              }};
+            </script>
+            <script data-cfasync="false" src="https://bauval.org/69b832ef8d2f851f1423966b05d583b0/invoke.js"></script>
+        </div>
+
         <div class="stats-grid">
             <div class="stat-card">
                 <div class="stat-num" id="statTotal">{total_jobs}</div>
@@ -573,3 +588,4 @@ if __name__ == "__main__":
     all_jobs = fetch_all_jobs()
     generate_html(all_jobs)
     print(f"Success! Generated index.html with {len(all_jobs)} total roles.")
+    
